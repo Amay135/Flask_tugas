@@ -45,13 +45,13 @@ flask-assignment-project/
 Clone this repository
 
 ```bash
-git clone https://github.com/Amay135/Flask_tugas.git
+git clone https://github.com/Amay135/flask-assignment-project.git
 ```
 
 Navigate to the project directory
 
 ```bash
-cd Flask_tugas
+cd flask-assignment-project
 ```
 
 Create a virtual environment (optional)
